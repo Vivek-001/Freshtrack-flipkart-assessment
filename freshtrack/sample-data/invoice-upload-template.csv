@@ -1,0 +1,4 @@
+Invoice_ID,Vendor_Name,Target_Warehouse_ID,Item_SKU,Item_Name,Expected_Quantity
+INV-BLR-1002,Green Valley Farms,WH-BLR-001,POTATO-AGRA-1KG,Potato Agra 1kg,60
+INV-BLR-1002,Green Valley Farms,WH-BLR-001,ONION-NASHIK-1KG,Onion Nashik 1kg,55
+INV-MUM-3001,Konkan Fresh,WH-MUM-001,MANGO-ALPHONSO-1DZ,Mango Alphonso 1 dozen,15
